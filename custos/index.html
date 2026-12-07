@@ -14,8 +14,8 @@
 <div class="wrap">
 <a class="logo" href="/">Herman Lange</a>
 <ul>
-<li class="hide-s"><a href="/narvaro/">NARVARO app</a></li>
 <li class="hide-s"><a href="/custos/" aria-current="page">Custos</a></li>
+<li class="hide-s"><a href="/narvaro/">NARVARO app</a></li>
 <li><a class="pill" href="#join">Join waitlist</a></li>
 </ul>
 </div>
@@ -46,11 +46,35 @@
 </div>
 </section>
 
-<section class="center">
+<section class="center" id="access">
 <div class="wrap">
-<h2>You decide what it sees.</h2>
+<!-- Access flow is not built yet: labelled "Coming to the beta" (Herman, 2026-12-07) -->
+<p class="badge">Coming to the beta</p>
+<h2>Access that fits the task.</h2>
+<p class="lead">For each task, a model on a private computer weighs what the task needs against what it would expose, and suggests the least access that still gets it done.</p>
+<div class="flow">
+<ol class="steps vertical">
+<li><h3>It suggests</h3><p>A local model reads the situation and proposes just the access this task needs.</p></li>
+<li><h3>You approve</h3><p>Approve it or trim it. Nothing is opened without your yes.</p></li>
+<li><h3>It does the work</h3><p>Custos uses that access for this task, and only this task.</p></li>
+<li><h3>It remembers</h3><p>The next time the same kind of task comes up in the same context, it already knows what you allowed.</p></li>
+</ol>
+<div class="access" role="img" aria-label="Illustration: Custos suggests only the access a task needs, for you to approve">
+<p class="access-head"><span class="spark"></span>Suggested by your private model</p>
+<p class="access-task">Prepare Thursday’s meeting with Anna</p>
+<ul class="access-list">
+<li class="on"><span>Calendar</span><em>This meeting</em></li>
+<li class="on"><span>Mail</span><em>Your thread with Anna</em></li>
+<li class="off"><span>Files</span><em>Not needed</em></li>
+<li class="off"><span>Rest of your inbox</span><em>Not needed</em></li>
+</ul>
+<div class="access-meter"><span>Exposure</span><i><b></b></i><span>Low</span></div>
+<div class="access-buttons"><span class="primary">Approve</span><span>Adjust</span></div>
+<p class="access-foot">Remembered for meeting prep with this team</p>
+</div>
+</div>
 <!-- CONFIRM: privacy claim about how Custos reads mail (private computer, not a cloud service; writes only what you approve) -->
-<p class="lead">Start with your calendar and the emails you pick, and go deeper only when it is worth it. Your mail is read first by an AI on a private computer, not a cloud service, and Custos writes only what you approve.</p>
+<p class="note">Everything Custos can reach is listed in one place, and you can take any of it back. Your mail is read first by an AI on a private computer, not a cloud service, and Custos writes only what you approve.</p>
 </div>
 </section>
 
