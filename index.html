@@ -5,76 +5,88 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>NARVARO</title>
 <meta name="description" content="NARVARO builds software that gives you time back: Custos and the NARVARO app.">
+<meta name="theme-color" content="#ffffff">
 <link rel="stylesheet" href="/style.css">
 <link rel="icon" href="data:,">
 </head>
 <body>
-<header class="hero">
-<svg class="scene" viewBox="0 0 1440 760" preserveAspectRatio="xMaxYMax slice" aria-hidden="true">
-<defs><radialGradient id="glow" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#fff3c4" stop-opacity=".9"/><stop offset="1" stop-color="#fff3c4" stop-opacity="0"/></radialGradient>
-<linearGradient id="lake" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#9cc3ff"/><stop offset="1" stop-color="#4f86f7"/></linearGradient></defs>
-<circle cx="1080" cy="470" r="260" fill="url(#glow)"/>
-<g class="sunc"><circle cx="1080" cy="470" r="92" fill="#ffc247"/></g>
-<path d="M0 540 C180 480 320 500 460 470 C620 436 760 500 900 488 C1060 474 1200 430 1440 470 V760 H0Z" fill="#79a5f3"/>
-<path d="M0 580 C200 540 380 560 560 532 C720 508 860 560 1040 548 C1220 536 1320 520 1440 540 V760 H0Z" fill="#1f7a5c"/>
-<g fill="#16684e"><path d="M120 586l22-70 22 70z"/><path d="M160 590l28-92 28 92z"/><path d="M1240 552l20-64 20 64z"/><path d="M1280 556l26-84 26 84z"/><path d="M1330 552l18-58 18 58z"/></g>
-<path d="M0 640 C260 600 520 628 760 612 C980 598 1200 620 1440 606 V760 H0Z" fill="url(#lake)" opacity=".9"/>
-<path d="M0 690 C240 660 520 690 780 672 C1020 656 1240 676 1440 664 V760 H0Z" fill="var(--forest)"/>
-</svg>
-<div class="in">
-<nav><a class="logo" href="/">NARVARO</a><div class="nav"><a href="#custos">Custos</a><a href="#app">App</a><a href="mailto:hello@narvaro.app">Contact</a><a class="cta" href="#join">Join waitlist</a></div></nav>
-<div class="head">
-<h1>Software that gives you time back.</h1>
-<p class="sub">Närvaro is Swedish for presence. We build tools that do the work quietly, so you can spend your day outside the screen.</p>
-</div>
+<header class="nav">
+<div class="wrap">
+<a class="logo" href="/">NARVARO</a>
+<ul>
+<li class="hide-s"><a href="#custos">Custos</a></li>
+<li class="hide-s"><a href="#app">App</a></li>
+<li><a class="pill" href="#join">Join waitlist</a></li>
+</ul>
 </div>
 </header>
 
-<section class="custos" id="custos">
-<div class="in">
-<p class="label">Custos · private beta</p>
+<main>
+<section class="hero center">
+<div class="wrap">
+<h1>Software that gives <br>you time back.</h1>
+<p class="lead">Närvaro is Swedish for presence. We build tools that do the work quietly, so you can spend your day outside the screen.</p>
+<div class="actions">
+<a class="pill" href="#custos">Meet Custos</a>
+<a class="more" href="#app">Get the NARVARO app</a>
+</div>
+</div>
+</section>
+
+<section class="alt center" id="custos">
+<div class="wrap">
+<p class="eyebrow">Custos · Private beta</p>
 <h2>Nothing you said yes to slips.</h2>
 <p class="lead">Custos catches what people ask of you, gets you started on it, and remembers how it went, so the next conversation picks up where the last one ended.</p>
-<div class="route">
-<div class="stop"><h3>An ask becomes a card</h3><p>A friend emails you. It shows up on your phone: yes, later or no.</p></div>
+
+<ol class="steps">
+<li><h3>An ask becomes a card</h3><p>A friend emails you. It shows up on your phone: yes, later or no.</p></li>
 <!-- CONFIRM: names Claude and ChatGPT -->
-<div class="stop"><h3>You start already briefed</h3><p>Tap the task and Claude or ChatGPT opens knowing who asked and what they said.</p></div>
-<div class="stop"><h3>The next meeting remembers</h3><p>Before you see them, a prep note says what you promised and what you did.</p></div>
-</div>
+<li><h3>You start already briefed</h3><p>Tap the task and Claude or ChatGPT opens knowing who asked and what they said.</p></li>
+<li><h3>The next meeting remembers</h3><p>Before you see them, a prep note says what you promised and what you did.</p></li>
+</ol>
+
 <!-- CONFIRM: privacy claim about how Custos reads mail (private computer, not a cloud service; writes only what you approve) -->
-<p class="lead" style="margin:0 0 32px">You choose how much it sees. Start with your calendar and the emails you pick, and go deeper only when it is worth it. Your mail is read first by an AI on a private computer, not a cloud service, and Custos writes only what you approve.</p>
+<p class="note">You choose how much it sees. Start with your calendar and the emails you pick, and go deeper only when it is worth it. Your mail is read first by an AI on a private computer, not a cloud service, and Custos writes only what you approve.</p>
+
+<div class="join">
 <form id="join" action="https://docs.google.com/forms/d/e/1FAIpQLScwEPWRgBtoWFqbR_OXI5tDlDJhLjPOldf-4fGe1tUBwVw9-Q/viewform" method="get">
 <input type="hidden" name="usp" value="pp_url">
 <input id="wl-email" name="entry.1989132722" type="email" required autocomplete="email" placeholder="Email address" aria-label="Email address">
-<button type="submit">Join the waitlist</button>
+<button class="pill" type="submit">Join the waitlist</button>
 </form>
-<p class="fine" id="wl-msg">Next comes a 3-minute form about the tools you use, so Herman can set you up himself.</p>
+<p class="small">Next comes a 3-minute form about the tools you use, so Herman can set you up himself.</p>
 <!-- CONFIRM: custos.narvaro.app does not exist, so "How Custos works" was dropped and Privacy points to this site's waitlist section -->
-<div class="links"><a href="/privacy#waitlist">Privacy</a></div>
+<p class="small"><a class="more" href="/privacy#waitlist">How we handle your email</a></p>
+</div>
 </div>
 </section>
 
-<section class="app" id="app">
-<div class="in">
-<div>
+<section class="center" id="app">
+<div class="wrap">
 <!-- CONFIRM: "free" (the app also has NARVARO Pro) -->
-<p class="label">NARVARO app · iPhone, free</p>
+<p class="eyebrow">NARVARO app · iPhone, free</p>
 <h2>Just show up.</h2>
 <p class="lead">Your gym visits, counted automatically. Nothing to tap, nothing to log.</p>
-<div class="links"><a href="https://apps.apple.com/app/id6758868970">Download on the App Store</a><a href="/narvaro/">More</a><a href="/privacy">Privacy</a></div>
+<div class="actions">
+<a class="pill dark" href="https://apps.apple.com/app/id6758868970">Download on the App Store</a>
+<a class="more" href="/narvaro/">Learn more</a>
 </div>
-<div class="week" aria-label="Example week: four visits">
-<div class="day on"><i></i>Mon</div><div class="day"><i></i>Tue</div><div class="day on"><i></i>Wed</div><div class="day"><i></i>Thu</div><div class="day on"><i></i>Fri</div><div class="day on"><i></i>Sat</div><div class="day"><i></i>Sun</div>
-<p class="streak">4 visits this week · example</p>
+<div class="phones">
+<div class="phone"><img src="/narvaro/img/home.jpg" width="600" height="1303" alt="Home: three visits this week, 75% of the weekly target" loading="lazy"></div>
+<div class="phone"><img src="/narvaro/img/stats.jpg" width="600" height="1303" alt="Progress: visits by month, this week against last week" loading="lazy"></div>
+<div class="phone"><img src="/narvaro/img/challenges.jpg" width="600" height="1303" alt="Challenges with friends and their progress" loading="lazy"></div>
 </div>
 </div>
 </section>
+</main>
 
+<footer>
+<div class="wrap">
 <!-- CONFIRM: your name and city in the footer -->
-<footer><div class="in"><span>Herman Lange · Cambridge, MA</span><a href="mailto:hello@narvaro.app">hello@narvaro.app</a></div></footer>
-<script>
-{const f=document.getElementById('join'),m=document.getElementById('wl-msg');
-if(f.getAttribute('action').startsWith('WAITLIST')){f.addEventListener('submit',e=>{e.preventDefault();m.textContent='Thank you. This preview saves nothing yet.'})}}
-</script>
+<span>NARVARO · Herman Lange · Cambridge, MA</span>
+<ul><li><a href="/privacy">Privacy</a></li><li><a href="mailto:hello@narvaro.app">hello@narvaro.app</a></li></ul>
+</div>
+</footer>
 </body>
 </html>
