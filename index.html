@@ -3,80 +3,63 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>NARVARO</title>
-<meta name="description" content="NARVARO builds software that gives you time back: Custos and the NARVARO app.">
+<title>NARVARO and Custos</title>
+<meta name="description" content="Two products: NARVARO, the gym app that counts your visits automatically, and Custos, which makes sure nothing you said yes to slips.">
 <meta name="theme-color" content="#ffffff">
 <link rel="stylesheet" href="/style.css">
 <link rel="icon" href="data:,">
+<script>
+/* Old links to the one-page site: send #custos and #join to the Custos page */
+if (location.hash === '#custos' || location.hash === '#join') location.replace('/custos/' + (location.hash === '#join' ? '#join' : ''));
+</script>
 </head>
 <body>
 <header class="nav">
 <div class="wrap">
-<a class="logo" href="/">NARVARO</a>
+<a class="logo" href="/">Herman Lange</a>
 <ul>
-<li class="hide-s"><a href="#custos">Custos</a></li>
-<li class="hide-s"><a href="#app">App</a></li>
-<li><a class="pill" href="#join">Join waitlist</a></li>
+<li><a href="/narvaro/">NARVARO app</a></li>
+<li><a href="/custos/">Custos</a></li>
 </ul>
 </div>
 </header>
 
 <main>
-<section class="hero center">
-<div class="wrap">
-<h1>Software that gives <br>you time back.</h1>
-<p class="lead">Närvaro is Swedish for presence. We build tools that do the work quietly, so you can spend your day outside the screen.</p>
-<div class="actions">
-<a class="pill" href="#custos">Meet Custos</a>
-<a class="more" href="#app">Get the NARVARO app</a>
-</div>
-</div>
-</section>
-
-<section class="alt center" id="custos">
-<div class="wrap">
-<p class="eyebrow">Custos · Private beta</p>
-<h2>Nothing you said yes to slips.</h2>
-<p class="lead">Custos catches what people ask of you, gets you started on it, and remembers how it went, so the next conversation picks up where the last one ended.</p>
-
-<ol class="steps">
-<li><h3>An ask becomes a card</h3><p>A friend emails you. It shows up on your phone: yes, later or no.</p></li>
-<!-- CONFIRM: names Claude and ChatGPT -->
-<li><h3>You start already briefed</h3><p>Tap the task and Claude or ChatGPT opens knowing who asked and what they said.</p></li>
-<li><h3>The next meeting remembers</h3><p>Before you see them, a prep note says what you promised and what you did.</p></li>
-</ol>
-
-<!-- CONFIRM: privacy claim about how Custos reads mail (private computer, not a cloud service; writes only what you approve) -->
-<p class="note">You choose how much it sees. Start with your calendar and the emails you pick, and go deeper only when it is worth it. Your mail is read first by an AI on a private computer, not a cloud service, and Custos writes only what you approve.</p>
-
-<div class="join">
-<form id="join" action="https://docs.google.com/forms/d/e/1FAIpQLScwEPWRgBtoWFqbR_OXI5tDlDJhLjPOldf-4fGe1tUBwVw9-Q/viewform" method="get">
-<input type="hidden" name="usp" value="pp_url">
-<input id="wl-email" name="entry.1989132722" type="email" required autocomplete="email" placeholder="Email address" aria-label="Email address">
-<button class="pill" type="submit">Join the waitlist</button>
-</form>
-<p class="small">Next comes a 3-minute form about the tools you use, so Herman can set you up himself.</p>
-<!-- CONFIRM: custos.narvaro.app does not exist, so "How Custos works" was dropped and Privacy points to this site's waitlist section -->
-<p class="small"><a class="more" href="/privacy#waitlist">How we handle your email</a></p>
-</div>
-</div>
-</section>
-
-<section class="center" id="app">
+<section class="tile center">
 <div class="wrap">
 <!-- CONFIRM: "free" (the app also has NARVARO Pro) -->
-<p class="eyebrow">NARVARO app · iPhone, free</p>
-<h2>Just show up.</h2>
+<p class="eyebrow">iPhone app · Free</p>
+<h2 class="name">NARVARO</h2>
+<p class="tag">Just show up.</p>
 <p class="lead">Your gym visits, counted automatically. Nothing to tap, nothing to log.</p>
 <div class="actions">
 <a class="pill dark" href="https://apps.apple.com/app/id6758868970">Download on the App Store</a>
 <a class="more" href="/narvaro/">Learn more</a>
 </div>
-<div class="phones">
-<div class="phone"><img src="/narvaro/img/home.jpg" width="600" height="1303" alt="Home: three visits this week, 75% of the weekly target" loading="lazy"></div>
-<div class="phone"><img src="/narvaro/img/stats.jpg" width="600" height="1303" alt="Progress: visits by month, this week against last week" loading="lazy"></div>
-<div class="phone"><img src="/narvaro/img/challenges.jpg" width="600" height="1303" alt="Challenges with friends and their progress" loading="lazy"></div>
+<div class="phones peek">
+<div class="phone"><img src="/narvaro/img/home.jpg" width="600" height="1303" alt="NARVARO home: three visits this week, 75% of the weekly target"></div>
+<div class="phone"><img src="/narvaro/img/stats.jpg" width="600" height="1303" alt="NARVARO progress: visits by month, this week against last week"></div>
+<div class="phone"><img src="/narvaro/img/challenges.jpg" width="600" height="1303" alt="NARVARO challenges with friends" loading="lazy"></div>
 </div>
+</div>
+</section>
+
+<section class="tile dark center">
+<div class="wrap">
+<p class="eyebrow">For your inbox and calendar · Private beta</p>
+<h2 class="name">Custos</h2>
+<p class="tag">Nothing you said yes to slips.</p>
+<p class="lead">Custos catches what people ask of you, gets you started on it, and remembers how it went.</p>
+<div class="actions">
+<a class="pill light" href="/custos/#join">Join the waitlist</a>
+<a class="more" href="/custos/">Learn more</a>
+</div>
+<div class="ask" aria-hidden="true">
+<p class="ask-from">Email from a friend</p>
+<p class="ask-title">Could you look at my deck before Friday?</p>
+<div class="ask-buttons"><span>Yes</span><span>Later</span><span>No</span></div>
+</div>
+<p class="small cap">Illustration: an ask, shown as a card on your phone.</p>
 </div>
 </section>
 </main>
@@ -84,8 +67,8 @@
 <footer>
 <div class="wrap">
 <!-- CONFIRM: your name and city in the footer -->
-<span>NARVARO · Herman Lange · Cambridge, MA</span>
-<ul><li><a href="/privacy">Privacy</a></li><li><a href="mailto:hello@narvaro.app">hello@narvaro.app</a></li></ul>
+<span>Made by Herman Lange · Cambridge, MA</span>
+<ul><li><a href="/narvaro/">NARVARO app</a></li><li><a href="/custos/">Custos</a></li><li><a href="/privacy">Privacy</a></li><li><a href="mailto:hello@narvaro.app">hello@narvaro.app</a></li></ul>
 </div>
 </footer>
 </body>
